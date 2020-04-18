@@ -1,6 +1,5 @@
 # Family tree project
 
-***
 ## What is it for?
 You can create a tree of your family!
 TODO
